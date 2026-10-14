@@ -1,5 +1,3 @@
-# TeamFlow — Documentation
-
 TeamFlow — REST API для управления проектами и задачами.
 
 ## 1. Общая информация
